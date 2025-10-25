@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-image: radial-gradient(
+    circle,
+    rgb(199, 204, 207) 0%,
+    rgb(29, 31, 30) 70%,
+    rgb(12, 12, 12) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  color: whitesmoke;
+}
+
+#drum-machine {
+  width: 500px;
+  height: 500px;
+  background-color: black;
+  border: 4px solid rgb(155, 153, 153, 0.5);
+  border-radius: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#pad-bank {
+  background-color: black;
+  width: 80%;
+  height: 80%;
+  margin: auto;
+  border-radius: 2%;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.drum-pad {
+  width: 27%;
+  height: 27%;
+  border-radius: 50%;
+  border: none;
+  margin: auto;
+  box-shadow: 1px 1px 15px rgb(230, 223, 230);
+  font-weight: 600;
+  font-size: larger;
+}
+
+#q,
+#a,
+#z {
+  background-image: radial-gradient(
+    circle,
+    rgb(245, 39, 39) 0%,
+    rgb(29, 31, 30) 70%,
+    rgb(78, 78, 78) 100%
+  );
+}
+
+#w,
+#s,
+#x {
+  background-image: radial-gradient(
+    circle,
+    rgb(158, 6, 189) 0%,
+    rgb(29, 31, 30) 70%,
+    rgb(78, 78, 78) 100%
+  );
+}
+
+#e,
+#d,
+#c {
+  background-image: radial-gradient(
+    circle,
+    rgb(43, 243, 43) 0%,
+    rgb(29, 31, 30) 70%,
+    rgb(78, 78, 78) 100%
+  );
+}
+
+#display {
+  width: 100px;
+  height: 50px;
+  background-color: rgba(44, 7, 148, 0.5);
+  box-shadow: 1px 1px 15px rgb(230, 223, 230);
+  margin: auto;
+  border-radius: 10%;
+  color: whitesmoke;
+  text-align: center;
+  line-height: 3;
+}
+
+.drum-pad:active {
+  transform: scale(0.9);
+  transition: transform 0.1s;
+  border-bottom-width: 2px;
+}
+
+.drum {
+  transform: scale(0.9);
+  transition: transform 0.1s;
+  border-bottom-width: 2px;
+}
